@@ -4,81 +4,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Updale Abdirahman - Personal Portfolio and CV">
+  <meta name="description" content="Updale Abdirahman - Personal Portfolio">
   <title>Updale Abdirahman | Portfolio</title>
+
   <link rel="stylesheet" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header>
-  <nav class="navbar container">
-    <a href="#home" class="logo">UP<span>.</span></a>
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">UP<span>.</span></a>
 
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact" class="nav-btn">Hire Me</a>
-    </div>
-  </nav>
-</header>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-<main>
-
-  <!-- HOME -->
-  <section class="hero container" id="home">
-
-    <div class="hero-text">
-      <p class="welcome"><span></span> AVAILABLE FOR OPPORTUNITIES</p>
-
-      <p class="small-title">HELLO, I'M</p>
-
-      <h1>Updale<br><span>Abdirahman.</span></h1>
-
-      <h2>Creative Professional & Web Developer</h2>
-
-      <p class="description">
-        I am a motivated individual passionate about technology,
-        creativity and professional growth. I enjoy learning new
-        skills, solving problems and creating meaningful digital
-        experiences.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#contact" class="btn red-btn">Hire Me ↗</a>
-        <a href="#about" class="btn dark-btn">Explore My CV</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-btn">Hire Me ↗</a>
       </div>
+    </nav>
+  </header>
 
-      <div class="social-links">
-        <a href="https://linkedin.com/" target="_blank">LinkedIn ↗</a>
-        <a href="https://github.com/" target="_blank">GitHub ↗</a>
-        <a href="mailto:your-email@example.com">Email ↗</a>
-      </div>
-    </div>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
 
-    <div class="hero-photo">
-      <div class="photo-box">
-        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43b?w=900"
-             alt="Professional profile portrait">
-      </div>
+      <div class="hero-text">
+        <p class="small-title">WELCOME TO MY PORTFOLIO</p>
 
-      <div class="photo-card">
-        <div class="red-icon">✦</div>
-        <div>
-          <strong>Updale Abdirahman</strong>
-          <small>Personal Portfolio</small>
+        <h1>
+          I'm <span>Updale</span><br>
+          Abdirahman
+        </h1>
+
+        <h2>Creative Developer & Designer</h2>
+
+        <p class="hero-description">
+          I create modern, responsive and beautiful digital
+          experiences. Welcome to my personal portfolio.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">View My Work</a>
+          <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">GitHub</a>
         </div>
       </div>
 
-      <div class="red-circle"></div>
-    </div>
+      <div class="hero-image">
+        <div class="image-border">
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700"
+            alt="Updale Abdirahman portrait">
+        </div>
+        <div class="image-label">UPDALE AB.</div>
+      </div>
 
+    </div>
   </section>
 
   <!-- ABOUT -->
@@ -86,98 +89,82 @@
     <div class="container">
 
       <div class="section-heading">
-        <p>01 / INTRODUCTION</p>
+        <p>GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
       </div>
 
-      <div class="about-grid">
-
+      <div class="about-content">
         <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=900"
-               alt="Professional portrait">
+          <img
+            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700"
+            alt="Profile portrait">
         </div>
 
-        <div class="about-content">
-          <h3>Turning ideas into meaningful experiences.</h3>
+        <div class="about-text">
+          <h3>I'm Updale Abdirahman</h3>
 
           <p>
-            My name is Updale Abdirahman. I am passionate about
-            technology, creativity and continuous learning.
-            I enjoy exploring new ideas and developing skills
-            that help me grow professionally.
+            I am passionate about technology, creativity and
+            building modern websites. I enjoy learning new skills
+            and creating digital solutions.
           </p>
 
           <p>
-            I believe in teamwork, responsibility, communication
-            and hard work. My goal is to contribute positively
-            to an organization while improving my abilities.
+            My goal is to become a professional developer and
+            create useful digital experiences for people and businesses.
           </p>
 
-          <div class="details">
-            <div><span>Name</span>Updale Abdirahman</div>
-            <div><span>Location</span>Somalia</div>
-            <div><span>Email</span>your-email@example.com</div>
-            <div><span>Status</span>Open to opportunities</div>
+          <div class="about-details">
+            <div><strong>Name:</strong> Updale Abdirahman</div>
+            <div><strong>Profession:</strong> Web Developer</div>
+            <div><strong>Location:</strong> Somalia</div>
+            <div><strong>Email:</strong> your-email@example.com</div>
           </div>
 
-          <a href="#contact" class="text-link">Let's connect ↗</a>
+          <a href="#contact" class="btn primary-btn">Let's Talk</a>
         </div>
-
       </div>
+
     </div>
   </section>
 
   <!-- SKILLS -->
-  <section class="section" id="skills">
+  <section class="section skills" id="skills">
     <div class="container">
 
       <div class="section-heading">
-        <p>02 / WHAT I DO</p>
+        <p>WHAT I CAN DO</p>
         <h2>My <span>Skills</span></h2>
       </div>
 
       <div class="skills-grid">
 
         <div class="skill-card">
-          <span class="number">01</span>
-          <div class="skill-icon">⌘</div>
-          <h3>Web Development</h3>
-          <p>Creating modern and responsive website experiences.</p>
+          <div class="skill-icon">01</div>
+          <h3>HTML</h3>
+          <p>Building structured and accessible web pages.</p>
+          <div class="skill-bar"><span style="width:90%"></span></div>
         </div>
 
         <div class="skill-card">
-          <span class="number">02</span>
-          <div class="skill-icon">✦</div>
-          <h3>Creativity</h3>
-          <p>Developing fresh ideas and creative solutions.</p>
+          <div class="skill-icon">02</div>
+          <h3>CSS</h3>
+          <p>Creating beautiful and responsive designs.</p>
+          <div class="skill-bar"><span style="width:85%"></span></div>
         </div>
 
         <div class="skill-card">
-          <span class="number">03</span>
-          <div class="skill-icon">◇</div>
-          <h3>Communication</h3>
-          <p>Sharing ideas clearly and effectively.</p>
+          <div class="skill-icon">03</div>
+          <h3>JavaScript</h3>
+          <p>Adding interactive features to websites.</p>
+          <div class="skill-bar"><span style="width:70%"></span></div>
         </div>
 
         <div class="skill-card">
-          <span class="number">04</span>
-          <div class="skill-icon">◎</div>
-          <h3>Problem Solving</h3>
-          <p>Finding practical solutions to different challenges.</p>
-        </div>
-
-        <div class="skill-card">
-          <span class="number">05</span>
-          <div class="skill-icon">↗</div>
-          <h3>Teamwork</h3>
-          <p>Working with others to achieve shared goals.</p>
-        </div>
-
-        <div class="skill-card">
-          <span class="number">06</span>
-          <div class="skill-icon">◷</div>
-          <h3>Time Management</h3>
-          <p>Organizing tasks and meeting important deadlines.</p>
+          <div class="skill-icon">04</div>
+          <h3>UI Design</h3>
+          <p>Designing clean and user-friendly interfaces.</p>
+          <div class="skill-bar"><span style="width:80%"></span></div>
         </div>
 
       </div>
@@ -189,40 +176,29 @@
     <div class="container">
 
       <div class="section-heading">
-        <p>03 / MY JOURNEY</p>
+        <p>MY JOURNEY</p>
         <h2>Experience & <span>Education</span></h2>
       </div>
 
       <div class="timeline">
 
         <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span>PROFESSIONAL EXPERIENCE</span>
-            <h3>Your Job Title</h3>
-            <h4>Company / Organization</h4>
-            <p>Add your work experience, responsibilities and achievements here.</p>
-          </div>
+          <span class="timeline-date">2025 - Present</span>
+          <h3>Web Development</h3>
+          <h4>Personal Learning</h4>
+          <p>
+            Learning web development and creating personal
+            projects using HTML, CSS and JavaScript.
+          </p>
         </div>
 
         <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span>EDUCATION</span>
-            <h3>Your Qualification</h3>
-            <h4>School / University</h4>
-            <p>Add your education, course and graduation details here.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <span>CERTIFICATION</span>
-            <h3>Your Certificate</h3>
-            <h4>Training Institution</h4>
-            <p>Add your certificates and professional training here.</p>
-          </div>
+          <span class="timeline-date">Your Education Year</span>
+          <h3>Your Education</h3>
+          <h4>Your School / University</h4>
+          <p>
+            Add your education details and achievements here.
+          </p>
         </div>
 
       </div>
@@ -234,29 +210,45 @@
     <div class="container">
 
       <div class="section-heading">
-        <p>04 / MY WORK</p>
+        <p>MY RECENT WORK</p>
         <h2>Featured <span>Projects</span></h2>
       </div>
 
       <div class="projects-grid">
 
         <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900"
-               alt="Website project">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+            alt="Website project">
           <div class="project-info">
-            <span>01 / WEB DEVELOPMENT</span>
-            <h3>Personal Portfolio</h3>
-            <p>A professional website designed to showcase skills and experience.</p>
+            <span>WEB DESIGN</span>
+            <h3>Business Website</h3>
+            <p>A modern website design for a business.</p>
+            <a href="#">View Project ↗</a>
           </div>
         </div>
 
         <div class="project-card">
-          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=900"
-               alt="Creative design">
+          <img
+            src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=800"
+            alt="Portfolio project">
           <div class="project-info">
-            <span>02 / CREATIVE DESIGN</span>
-            <h3>Creative Design</h3>
-            <p>Modern visual concepts and creative digital presentations.</p>
+            <span>DEVELOPMENT</span>
+            <h3>Portfolio Website</h3>
+            <p>A clean and responsive personal portfolio.</p>
+            <a href="#">View Project ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800"
+            alt="Mobile design project">
+          <div class="project-info">
+            <span>UI DESIGN</span>
+            <h3>Mobile App Design</h3>
+            <p>A modern interface concept for mobile users.</p>
+            <a href="#">View Project ↗</a>
           </div>
         </div>
 
@@ -266,32 +258,86 @@
 
   <!-- CONTACT -->
   <section class="section contact" id="contact">
-    <div class="container contact-box">
+    <div class="container">
 
-      <p>05 / GET IN TOUCH</p>
-      <h2>Let's work <span>together.</span></h2>
+      <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+      </div>
 
-      <p>
-        Looking for a motivated professional?
-        Let's connect and discuss opportunities.
-      </p>
+      <div class="contact-content">
 
-      <a href="mailto:your-email@example.com" class="btn red-btn">
-        Contact Me ↗
-      </a>
+        <div class="contact-info">
+          <h3>Let's Work Together</h3>
+          <p>
+            Have a project or an opportunity? Feel free to contact me.
+          </p>
 
+          <div class="contact-detail">
+            <strong>Email</strong>
+            <p>your-email@example.com</p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Location</strong>
+            <p>Somalia</p>
+          </div>
+
+          <div class="contact-detail">
+            <strong>Social Media</strong>
+            <p>Facebook | Instagram | GitHub</p>
+          </div>
+        </div>
+
+        <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn primary-btn">Send Message ↗</button>
+        </form>
+
+      </div>
     </div>
   </section>
 
-</main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <a href="#home" class="logo">UP<span>.</span></a>
+      <p>© 2026 Updale Abdirahman. All Rights Reserved.</p>
+      <a href="#home" class="back-top">Back to Top ↑</a>
+    </div>
+  </footer>
 
-<footer>
-  <div class="container footer-content">
-    <a href="#home" class="logo">UP<span>.</span></a>
-    <p>© 2026 Updale Abdirahman. All Rights Reserved.</p>
-    <a href="#home">Back to Top ↑</a>
-  </div>
-</footer>
+  <!-- MOBILE MENU JAVASCRIPT -->
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+
+      menuToggle.classList.toggle("active", isOpen);
+      menuToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 650) {
+        navLinks.classList.remove("show");
+        menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  </script>
 
 </body>
 </html>
